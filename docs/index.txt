@@ -1,5 +1,5 @@
-timestamp: 2026-12-10 01:40 UTC
-fonte: USDT/BRL diario=binance semanal=binance | USD/BRL diario=yahoo/query1 semanal=yahoo/query1
+timestamp: 2026-12-10 02:40 UTC
+fonte: USDT/BRL diario=binance semanal=binance | USD/BRL diario=indisponivel semanal=indisponivel
 fontes_em_cascata: USDT/BRL binance -> mercadobitcoin | USD/BRL yahoo/query1 -> yahoo/query2 (vale a primeira que responder)
 indicadores: RSI e DMI/ADX por Wilder/RMA com periodos por timeframe (RSI diario 21, semanal 14; DMI/ADX diario 28/42, semanal 14/21), EMA(89) exponencial
 volume: USD/BRL nao_aplicavel (cambio a vista e' balcao, sem tape publico) | USDT/BRL real (negocia em corretora)
@@ -10,17 +10,17 @@ nota: a linha "eventos:" existe so no bloco diario; no semanal ela se chama "eve
 
 USDT/BRL
 timeframe: diario
-preco_atual: 5.7220
+preco_atual: 5.7221
 vela_atual_em_formacao: sim
 candle_atual_data: 2026-12-10
 candle_atual_open: 5.7063
-candle_atual_high: 5.7220
+candle_atual_high: 5.7310
 candle_atual_low: 5.7063
-candle_atual_close_provisorio: 5.7220
+candle_atual_close_provisorio: 5.7221
 candle_atual_var_pct_desde_abertura: 0.28
 ema89: 5.4922
 posicao_vs_ema89: acima
-distancia_ema89_pct: 4.18
+distancia_ema89_pct: 4.19
 
 # principais: calculados SOMENTE com velas fechadas
 rsi_length: 21
@@ -41,9 +41,9 @@ atr14_pct: 2.22
 
 # PROVISORIOS: incluem a vela em formacao e PODEM MUDAR ate o
 # fechamento diario. NAO sao a referencia principal.
-rsi_provisorio: 52.71
-di_plus_provisorio: 26.18
-di_minus_provisorio: 21.27
+rsi_provisorio: 52.72
+di_plus_provisorio: 26.10
+di_minus_provisorio: 21.21
 adx_provisorio: 28.10
 
 candle_fechado_1: data=2026-12-09 open=5.7368 high=5.7590 low=5.6845 close=5.7079 direcao=baixa corpo=0.0289 sombra_sup=0.0222 sombra_inf=0.0234 volume=123840497.7000 ema89=5.4922 rsi=52.14 di_plus=26.32 di_minus=21.38 adx=28.53
@@ -76,22 +76,22 @@ niveis_manuais_resistencia_mais_proxima_provisoria: nivel_5_73
 niveis_manuais_resistencia_distancia_atr_provisoria: 0.06
 niveis_manuais_faixa_do_preco_provisoria: faixa_5_693_5_733
 niveis_manuais_suporte_alcancado_pela_minima_provisorio: nenhuma
-niveis_manuais_resistencia_alcancada_pela_maxima_provisoria: nenhuma
+niveis_manuais_resistencia_alcancada_pela_maxima_provisoria: nivel_5_73
 niveis_manuais_alinhamento: alinhado
 niveis_manuais_faixas_corroboradas: 16 de 16
 niveis_manuais_faixas_sem_zona: nenhuma
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.070
+fracao_periodo_decorrida: 0.111
 volume_parcial: sim
-volume_atual: 2595675.4000
+volume_atual: 6580407.5000
 volume_ultima_fechada: 123840497.7000
 volume_media20: 90379959.5400
 volume_vs_media_pct: 37.02
 volume_referencia: ultima_vela_fechada
 volume_classificacao: acima_da_media
 volume_tendencia_3_fechadas: irregular
-trades_vela_atual: 3097
+trades_vela_atual: 4940
 
 estrutura_preco: HH_HL
 estrutura_tendencia: alta
@@ -111,10 +111,10 @@ sombra_sup_pct_range: 29.80
 sombra_inf_pct_range: 31.41
 sombra_sup_vs_corpo: 0.77
 sombra_inf_vs_corpo: 0.81
-candle_atual_corpo_pct_range: 100.00
-candle_atual_sombra_sup_pct_range: 0.00
+candle_atual_corpo_pct_range: 63.97
+candle_atual_sombra_sup_pct_range: 36.03
 candle_atual_sombra_inf_pct_range: 0.00
-candle_atual_sombra_sup_vs_corpo: 0.00
+candle_atual_sombra_sup_vs_corpo: 0.56
 candle_atual_sombra_inf_vs_corpo: 0.00
 
 eventos: nenhum cruzamento nesta vela
@@ -127,14 +127,14 @@ padroes_enfraquecimento: nenhum
 tres_soldados_diagnostico: nao_aplicavel
 padrao_candles: nenhum
 padrao_em_formacao: nenhum
-alertas_tecnicos: faixa_5_693_5_733, divergencia_bullish_oculta_confirmada
+alertas_tecnicos: faixa_5_693_5_733, rompimento_intradiario_5_73, divergencia_bullish_oculta_confirmada
 
 zonas_automaticas_total: 6
 zona_auto_1: id=usdt|diario|z30 tipo=suporte status=ativa estado=em_teste score=85 estrutural=5.691681-5.751319 operacional=5.690986-5.754384 centro=5.722685 toques=11 rejeicoes=8 role_reversal=sim dist_pct=-0.01 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_2: id=usdt|diario|z57 tipo=resistencia status=ativa estado=abaixo score=79 estrutural=5.776042-5.788958 operacional=5.750801-5.814199 centro=5.782500 toques=6 rejeicoes=3 role_reversal=nao dist_pct=-1.05 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
+zona_auto_2: id=usdt|diario|z57 tipo=resistencia status=ativa estado=abaixo score=79 estrutural=5.776042-5.788958 operacional=5.750801-5.814199 centro=5.782500 toques=6 rejeicoes=3 role_reversal=nao dist_pct=-1.04 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 zona_auto_3: id=usdt|diario|z46 tipo=resistencia status=ativa estado=abaixo score=67 estrutural=5.786564-5.824436 operacional=5.773801-5.837199 centro=5.805500 toques=7 rejeicoes=1 role_reversal=nao dist_pct=-1.44 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 zona_auto_4: id=usdt|diario|z40 tipo=suporte status=ativa estado=acima score=84 estrutural=5.596979-5.653021 operacional=5.593382-5.656781 centro=5.625081 toques=13 rejeicoes=10 role_reversal=sim dist_pct=1.72 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_5: id=usdt|diario|z77 tipo=suporte status=ativa estado=acima score=93 estrutural=5.584930-5.643070 operacional=5.582246-5.645645 centro=5.613945 toques=8 rejeicoes=7 role_reversal=sim dist_pct=1.92 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
+zona_auto_5: id=usdt|diario|z77 tipo=suporte status=ativa estado=acima score=93 estrutural=5.584930-5.643070 operacional=5.582246-5.645645 centro=5.613945 toques=8 rejeicoes=7 role_reversal=sim dist_pct=1.93 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 zona_auto_6: id=usdt|diario|z27 tipo=suporte status=ativa estado=acima score=78 estrutural=5.473353-5.535047 operacional=5.473105-5.536503 centro=5.504804 toques=19 rejeicoes=13 role_reversal=sim dist_pct=3.95 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 
 confluencia_entrada: estrutura_de_alta_preservada, di_plus_dominante
@@ -144,128 +144,7 @@ deterioracao_tendencia: nenhuma
 
 USD/BRL
 timeframe: diario
-preco_atual: 5.6774
-vela_atual_em_formacao: sim
-candle_atual_data: 2026-12-09
-candle_atual_open: 5.7107
-candle_atual_high: 5.7239
-candle_atual_low: 5.6703
-candle_atual_close_provisorio: 5.6774
-candle_atual_var_pct_desde_abertura: -0.58
-ema89: 5.3815
-posicao_vs_ema89: acima
-distancia_ema89_pct: 5.50
-
-# principais: calculados SOMENTE com velas fechadas
-rsi_length: 21
-rsi_fechado: 59.54
-dmi_di_length: 28
-dmi_adx_smoothing: 42
-di_plus_fechado: 32.86
-di_minus_fechado: 19.69
-adx_fechado: 25.40
-ultimo_fechamento_data: 2026-12-08
-ultimo_fechamento_close: 5.7107
-ema89_fechada_atual: 5.3815
-ema89_fechada_anterior: 5.3740
-ema89_cruzamento_fechado: nenhum
-distancia_ema89_fechada_atr: 3.35
-atr14: 0.0982
-atr14_pct: 1.72
-
-# PROVISORIOS: incluem a vela em formacao e PODEM MUDAR ate o
-# fechamento diario. NAO sao a referencia principal.
-rsi_provisorio: 57.40
-di_plus_provisorio: 32.14
-di_minus_provisorio: 19.26
-adx_provisorio: 25.39
-
-candle_fechado_1: data=2026-12-08 open=5.6872 high=5.7990 low=5.6704 close=5.7107 direcao=alta corpo=0.0235 sombra_sup=0.0883 sombra_inf=0.0168 ema89=5.3815 rsi=59.54 di_plus=32.86 di_minus=19.69 adx=25.40
-candle_fechado_2: data=2026-12-07 open=5.6948 high=5.7190 low=5.6313 close=5.6872 direcao=baixa corpo=0.0076 sombra_sup=0.0242 sombra_inf=0.0559 ema89=5.3740 rsi=58.50 di_plus=31.27 di_minus=20.75 adx=25.40
-candle_fechado_3: data=2026-12-04 open=5.6603 high=5.7145 low=5.6470 close=5.7034 direcao=alta corpo=0.0431 sombra_sup=0.0111 sombra_inf=0.0133 ema89=5.3669 rsi=59.50 di_plus=32.42 di_minus=20.86 adx=25.53
-
-
-nivel_5_70_estado: rompimento_falhou
-nivel_5_70_direcao: alta
-nivel_5_70_preco_rompimento: 5.7833
-nivel_5_70_rompeu_em: 2026-11-16
-nivel_5_70_ultimo_contato: 2026-12-08
-nivel_5_70_afastado: nao
-nivel_5_70_historico: rompido@2026-11-17 rompimento_falhou@2026-11-26
-nivel_5_63_estado: rompimento_falhou
-nivel_5_63_direcao: baixa
-nivel_5_63_preco_rompimento: 5.5582
-nivel_5_63_rompeu_em: 2026-11-27
-nivel_5_63_ultimo_contato: 2026-12-07
-nivel_5_63_afastado: nao
-nivel_5_63_historico: em_reteste@2026-12-03 rompimento_falhou@2026-12-04
-niveis_mudancas_nesta_vela: nenhuma
-niveis_mudancas_atrasadas: nenhuma
-niveis_manuais_situacao: atual
-niveis_manuais_faixa_mais_proxima: faixa_5_671_5_701
-niveis_manuais_distancia_atr: 0.10
-niveis_manuais_suporte_mais_proximo_provisorio: faixa_5_625_5_637
-niveis_manuais_suporte_distancia_atr_provisoria: 0.41
-niveis_manuais_resistencia_mais_proxima_provisoria: nivel_5_70
-niveis_manuais_resistencia_distancia_atr_provisoria: 0.23
-niveis_manuais_faixa_do_preco_provisoria: faixa_5_671_5_701
-niveis_manuais_suporte_alcancado_pela_minima_provisorio: nenhuma
-niveis_manuais_resistencia_alcancada_pela_maxima_provisoria: nivel_5_70
-niveis_manuais_alinhamento: parcial
-niveis_manuais_faixas_corroboradas: 16 de 17
-niveis_manuais_faixas_sem_zona: faixa_5_796_5_825
-zonas_candidatas_a_faixa: 5.8609-5.8788 score=81 toques=10 (acima do fechamento)
-
-fracao_periodo_decorrida: 1.000
-volume_disponivel: nao
-
-estrutura_preco: HH_HL
-estrutura_tendencia: alta
-estrutura_ultimo_topo: HH
-estrutura_ultimo_fundo: HL
-estrutura_eventos: nenhum
-pivos_fractal: 5/5
-pivos_topos_recentes: 2026-10-15=5.0991 2026-10-26=5.6053 2026-11-23=6.0055
-pivos_fundos_recentes: 2026-10-05=4.9342 2026-10-23=4.9636 2026-11-27=5.4762
-
-divergencia_rsi: nenhuma
-divergencia_rsi_provisoria: nenhuma
-
-corpo_pct_range: 18.27
-sombra_sup_pct_range: 68.66
-sombra_inf_pct_range: 13.06
-sombra_sup_vs_corpo: 3.76
-sombra_inf_vs_corpo: 0.71
-candle_atual_corpo_pct_range: 62.13
-candle_atual_sombra_sup_pct_range: 24.63
-candle_atual_sombra_inf_pct_range: 13.25
-candle_atual_sombra_sup_vs_corpo: 0.40
-candle_atual_sombra_inf_vs_corpo: 0.21
-
-eventos: nenhum cruzamento nesta vela
-mediana_corpo_20: 0.033950
-contexto_antes_do_trio: queda_regiao_baixa
-padrao_trio_contexto: nao_aplicavel
-padrao_trio_confirmacao_estrutural: contradiz
-padrao_trio_evidencias_fraqueza: sombras_superiores_crescentes
-padroes_enfraquecimento: nenhum
-tres_soldados_diagnostico: nao_aplicavel
-padrao_candles: shooting_star
-padrao_em_formacao: nenhum
-alertas_tecnicos: faixa_5_671_5_701, rompimento_confirmado_fraco_5_70
-
-zonas_automaticas_total: 6
-zona_auto_1: id=usd|diario|z41 tipo=suporte status=ativa estado=em_teste score=85 estrutural=5.671158-5.696342 operacional=5.659189-5.708310 centro=5.683750 toques=9 rejeicoes=5 role_reversal=sim dist_pct=-0.11 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_2: id=usd|diario|z63 tipo=suporte status=ativa estado=em_teste score=85 estrutural=5.697540-5.704260 operacional=5.676340-5.725461 centro=5.700900 toques=12 rejeicoes=7 role_reversal=sim dist_pct=-0.41 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_3: id=usd|diario|z49 tipo=resistencia status=ativa estado=abaixo score=85 estrutural=5.728528-5.765872 operacional=5.722639-5.771760 centro=5.747200 toques=13 rejeicoes=6 role_reversal=sim dist_pct=-1.21 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_4: id=usd|diario|z62 tipo=resistencia status=ativa estado=acima score=85 estrutural=5.626306-5.636994 operacional=5.607089-5.656210 centro=5.631650 toques=10 rejeicoes=7 role_reversal=sim dist_pct=0.81 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_5: id=usd|diario|z27 tipo=resistencia status=ativa estado=acima score=85 estrutural=5.595147-5.631452 operacional=5.588739-5.637860 centro=5.613300 toques=12 rejeicoes=8 role_reversal=sim dist_pct=1.14 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_6: id=usd|diario|z48 tipo=resistencia status=ativa estado=acima score=84 estrutural=5.577980-5.606620 operacional=5.567739-5.616860 centro=5.592300 toques=10 rejeicoes=7 role_reversal=sim dist_pct=1.52 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-
-confluencia_entrada: estrutura_de_alta_preservada, di_plus_dominante
-confluencia_pullback: tendencia_hh_hl_preservada, di_plus_ainda_dominante
-riscos_tecnicos: sombras_superiores_crescentes
-deterioracao_tendencia: rompimento_falhou
+FALHA: yahoo/query1: Yahoo 1h: cobertura incompleta em 2026-12-09 (hora ausente) | yahoo/query2: Yahoo 1h: cobertura incompleta em 2026-12-09 (hora ausente)
 
 ========== GRAFICO SEMANAL ==========
 
@@ -345,16 +224,16 @@ niveis_manuais_faixas_corroboradas: 16 de 16
 niveis_manuais_faixas_sem_zona: nenhuma
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.439
+fracao_periodo_decorrida: 0.444
 volume_parcial: sim
-volume_atual: 352996929.8000
+volume_atual: 356981664.5000
 volume_ultima_fechada: 730667742.9000
 volume_media20: 444712608.0900
 volume_vs_media_pct: 64.30
 volume_referencia: ultima_vela_fechada
 volume_classificacao: expansao_forte
 volume_tendencia_3_fechadas: crescente
-trades_vela_atual: 218768
+trades_vela_atual: 220612
 volume_semana_dias_fechados: 3
 volume_semana_soma_dias_fechados: 350401254.4000
 volume_semanas_anteriores_mesmos_dias_media: 250421167.7125
@@ -412,158 +291,13 @@ deterioracao_tendencia: nenhuma
 
 USD/BRL
 timeframe: semanal
-preco_atual: 5.6774
-vela_atual_em_formacao: sim
-candle_atual_data: 2026-12-07
-candle_atual_open: 5.6948
-candle_atual_high: 5.7990
-candle_atual_low: 5.6313
-candle_atual_close_provisorio: 5.6774
-candle_atual_var_pct_desde_abertura: -0.31
-ema89: 5.3122
-posicao_vs_ema89: acima
-distancia_ema89_pct: 6.87
-
-# principais: calculados SOMENTE com velas semanais fechadas
-rsi_length: 14
-rsi_fechado: 61.51
-dmi_di_length: 14
-dmi_adx_smoothing: 21
-di_plus_fechado: 31.51
-di_minus_fechado: 13.95
-adx_fechado: 21.53
-ultimo_fechamento_data: 2026-11-30
-ultimo_fechamento_close: 5.7034
-ema89_fechada_atual: 5.3122
-ema89_fechada_anterior: 5.3033
-ema89_cruzamento_fechado: nenhum
-distancia_ema89_fechada_atr: 1.98
-ema89_semanal_estado: confirmada
-ema89_semanal_direcao: acima
-ema89_semanal_cruzou_em: 2026-10-26
-ema89_semanal_confirmada_em: 2026-10-26
-ema89_semanal_cancelada_em: --
-ema89_semanal_confirmacao: nenhum
-ema89_semanal_evento_id: --
-atr14: 0.1971
-atr14_pct: 3.46
-
-# PROVISORIOS: incluem a vela em formacao e PODEM MUDAR ate o
-# fechamento semanal. NAO sao a referencia principal.
-rsi_provisorio: 60.59
-di_plus_provisorio: 32.67
-di_minus_provisorio: 13.09
-adx_provisorio: 22.54
-
-candle_fechado_1: data=2026-11-30 open=5.5595 high=5.7145 low=5.4999 close=5.7034 direcao=alta corpo=0.1439 sombra_sup=0.0111 sombra_inf=0.0596 ema89=5.3122 rsi=61.51 di_plus=31.51 di_minus=13.95 adx=21.53
-candle_fechado_2: data=2026-11-23 open=5.9797 high=6.0055 low=5.4762 close=5.5582 direcao=baixa corpo=0.4215 sombra_sup=0.0258 sombra_inf=0.0820 ema89=5.3033 rsi=58.19 di_plus=34.17 di_minus=15.12 adx=20.67
-candle_fechado_3: data=2026-11-16 open=5.6666 high=5.9578 low=5.6408 close=5.9488 direcao=alta corpo=0.2822 sombra_sup=0.0090 sombra_inf=0.0258 ema89=5.2975 rsi=74.19 di_plus=42.35 di_minus=11.30 adx=19.77
-
-
-nivel_5_70_estado: rompimento_falhou
-nivel_5_70_direcao: alta
-nivel_5_70_preco_rompimento: 5.9488
-nivel_5_70_rompeu_em: 2026-11-16
-nivel_5_70_ultimo_contato: 2026-11-30
-nivel_5_70_afastado: nao
-nivel_5_70_historico: rompimento_falhou@2026-11-23
-nivel_5_63_estado: sem_registro
-nivel_5_63_historico: nenhum
-niveis_mudancas_nesta_vela: nenhuma
-niveis_mudancas_atrasadas: nenhuma
-niveis_manuais_situacao: atual
-niveis_manuais_faixa_mais_proxima: faixa_5_671_5_701
-niveis_manuais_distancia_atr: 0.01
-niveis_manuais_suporte_mais_proximo_provisorio: faixa_5_625_5_637
-niveis_manuais_suporte_distancia_atr_provisoria: 0.21
-niveis_manuais_resistencia_mais_proxima_provisoria: nivel_5_70
-niveis_manuais_resistencia_distancia_atr_provisoria: 0.11
-niveis_manuais_faixa_do_preco_provisoria: faixa_5_671_5_701
-niveis_manuais_suporte_alcancado_pela_minima_provisorio: faixa_5_625_5_637
-niveis_manuais_resistencia_alcancada_pela_maxima_provisoria: faixa_5_796_5_825
-niveis_manuais_alinhamento: alinhado
-niveis_manuais_faixas_corroboradas: 17 de 17
-niveis_manuais_faixas_sem_zona: nenhuma
-zonas_candidatas_a_faixa: nenhuma
-
-fracao_periodo_decorrida: 0.439
-volume_disponivel: nao
-
-estrutura_preco: LH_LL
-estrutura_tendencia: baixa
-estrutura_ultimo_topo: LH
-estrutura_ultimo_fundo: LL
-estrutura_eventos: nenhum
-pivos_fractal: 2/2
-pivos_topos_recentes: 2026-06-22=5.2213 2026-08-10=5.2482 2026-09-28=5.2411
-pivos_fundos_recentes: 2026-07-20=5.0438 2026-08-31=5.0673 2026-10-05=4.9342
-
-divergencia_rsi: nenhuma
-divergencia_rsi_provisoria: nenhuma
-
-corpo_pct_range: 67.05
-sombra_sup_pct_range: 5.17
-sombra_inf_pct_range: 27.77
-sombra_sup_vs_corpo: 0.08
-sombra_inf_vs_corpo: 0.41
-candle_atual_corpo_pct_range: 10.38
-candle_atual_sombra_sup_pct_range: 62.13
-candle_atual_sombra_inf_pct_range: 27.49
-candle_atual_sombra_sup_vs_corpo: 5.99
-candle_atual_sombra_inf_vs_corpo: 2.65
-
-eventos_semanal: nenhum cruzamento nesta vela
-mediana_corpo_20: 0.089000
-contexto_antes_do_trio: alta_regiao_alta
-padrao_trio_contexto: nao_aplicavel
-padrao_trio_confirmacao_estrutural: contradiz
-padrao_trio_evidencias_fraqueza: nenhuma
-padroes_enfraquecimento: nenhum
-tres_soldados_diagnostico: nao_aplicavel
-padrao_candles: nenhum
-padrao_em_formacao: nenhum
-alertas_tecnicos: faixa_5_671_5_701, rompimento_confirmado_fraco_5_70, adx_subindo_com_di_plus_dominante
-
-zonas_automaticas_total: 6
-zona_auto_1: id=usd|semanal|z91 tipo=resistencia status=ativa estado=em_teste score=76 estrutural=5.658085-5.710616 operacional=5.630453-5.728987 centro=5.679720 toques=10 rejeicoes=7 role_reversal=nao dist_pct=-0.04 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_2: id=usd|semanal|z41 tipo=resistencia status=ativa estado=abaixo score=77 estrutural=5.743184-5.760916 operacional=5.702710-5.801243 centro=5.751977 toques=7 rejeicoes=4 role_reversal=nao dist_pct=-1.30 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_3: id=usd|semanal|z57 tipo=resistencia status=ativa estado=abaixo score=76 estrutural=5.792947-5.813354 operacional=5.754055-5.852588 centro=5.803322 toques=7 rejeicoes=4 role_reversal=nao dist_pct=-2.17 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_4: id=usd|semanal|z76 tipo=resistencia status=ativa estado=em_teste score=95 estrutural=5.625388-5.683012 operacional=5.611598-5.710131 centro=5.660864 toques=5 rejeicoes=3 role_reversal=sim dist_pct=0.29 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_5: id=usd|semanal|z48 tipo=resistencia status=ativa estado=acima score=68 estrutural=5.599311-5.636489 operacional=5.567695-5.666229 centro=5.616962 toques=3 rejeicoes=2 role_reversal=nao dist_pct=1.08 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_6: id=usd|semanal|z63 tipo=resistencia status=ativa estado=acima score=76 estrutural=5.573412-5.600288 operacional=5.537573-5.636106 centro=5.586840 toques=5 rejeicoes=2 role_reversal=sim dist_pct=1.62 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-
-confluencia_entrada: di_plus_dominante
-confluencia_pullback: di_plus_ainda_dominante
-riscos_tecnicos: nenhum
-deterioracao_tendencia: estrutura_de_baixa, rompimento_falhou
+FALHA: yahoo/query1: Yahoo 1h: cobertura incompleta em 2026-12-09 (hora ausente) | yahoo/query2: Yahoo 1h: cobertura incompleta em 2026-12-09 (hora ausente)
 
 ========== TRILHO DE EXECUCAO ==========
 
-# USDT/BRL. NAO entra em nenhum indicador: e' o custo de
-# atravessar, nao a leitura tecnica do dolar.
-# Premio ALTO encarece dolarizar (comprar USDT) e favorece
-# desdolarizar (vender USDT). Premio BAIXO, o contrario.
-trilho_disponivel: sim
-trilho_par: USDT/BRL
-trilho_fonte: binance
-trilho_preco: 5.7220
-trilho_dia: 2026-12-10
-trilho_premio_pct: 0.79
-trilho_usd_referencia: 5.6774
-trilho_usd_referencia_dia: 2026-12-09
-trilho_premio_defasagem_dias: 1
-trilho_premio_comparavel: nao
-trilho_premio_janela_dias: 180
-trilho_premio_dias_comparados: 180
-trilho_premio_percentil: 89
-trilho_premio_mediana: 0.33
-trilho_premio_p25: 0.19
-trilho_premio_p75: 0.51
-trilho_premio_classificacao: caro
-trilho_volume_usdt_ultimo_fechado: 123840498
-trilho_volume_usdt_ultimo_fechado_dia: 2026-12-09
-trilho_volume_usdt_mediana_30d: 86821100
+trilho_disponivel: nao
+trilho_falha: serie indisponivel nesta execucao: USD/BRL
 
-GATILHOS ATIVOS: usdt_faixa_5_693_5_733, usd_faixa_5_671_5_701
+GATILHOS ATIVOS: usdt_faixa_5_693_5_733
 
 fim do relatorio
