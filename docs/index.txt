@@ -1,4 +1,4 @@
-timestamp: 2026-12-13 03:16 UTC
+timestamp: 2026-12-13 03:40 UTC
 fonte: USDT/BRL diario=binance semanal=binance | USD/BRL diario=yahoo/query1 semanal=yahoo/query1
 fontes_em_cascata: USDT/BRL binance -> mercadobitcoin | USD/BRL yahoo/query1 -> yahoo/query2 (vale a primeira que responder)
 indicadores: RSI e DMI/ADX por Wilder/RMA com periodos por timeframe (RSI diario 21, semanal 14; DMI/ADX diario 28/42, semanal 14/21), EMA(89) exponencial
@@ -10,13 +10,13 @@ nota: a linha "eventos:" existe so no bloco diario; no semanal ela se chama "eve
 
 USDT/BRL
 timeframe: diario
-preco_atual: 5.7832
+preco_atual: 5.7833
 vela_atual_em_formacao: sim
 candle_atual_data: 2026-12-13
 candle_atual_open: 5.7816
 candle_atual_high: 5.7900
 candle_atual_low: 5.7811
-candle_atual_close_provisorio: 5.7832
+candle_atual_close_provisorio: 5.7833
 candle_atual_var_pct_desde_abertura: 0.03
 ema89: 5.5117
 posicao_vs_ema89: acima
@@ -41,7 +41,7 @@ atr14_pct: 2.05
 
 # PROVISORIOS: incluem a vela em formacao e PODEM MUDAR ate o
 # fechamento diario. NAO sao a referencia principal.
-rsi_provisorio: 54.84
+rsi_provisorio: 54.85
 di_plus_provisorio: 26.33
 di_minus_provisorio: 19.55
 adx_provisorio: 27.23
@@ -82,16 +82,16 @@ niveis_manuais_faixas_corroboradas: 16 de 16
 niveis_manuais_faixas_sem_zona: nenhuma
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.136
+fracao_periodo_decorrida: 0.153
 volume_parcial: sim
-volume_atual: 5367256.1000
+volume_atual: 5400484.8000
 volume_ultima_fechada: 28336953.1000
 volume_media20: 95439673.6950
 volume_vs_media_pct: -70.31
 volume_referencia: ultima_vela_fechada
 volume_classificacao: contracao_forte
 volume_tendencia_3_fechadas: decrescente
-trades_vela_atual: 4754
+trades_vela_atual: 5053
 
 estrutura_preco: LH_HL
 estrutura_tendencia: lateral_contracao
@@ -111,11 +111,11 @@ sombra_sup_pct_range: 27.18
 sombra_inf_pct_range: 36.31
 sombra_sup_vs_corpo: 0.74
 sombra_inf_vs_corpo: 0.99
-candle_atual_corpo_pct_range: 17.98
-candle_atual_sombra_sup_pct_range: 76.40
+candle_atual_corpo_pct_range: 19.10
+candle_atual_sombra_sup_pct_range: 75.28
 candle_atual_sombra_inf_pct_range: 5.62
-candle_atual_sombra_sup_vs_corpo: 4.25
-candle_atual_sombra_inf_vs_corpo: 0.31
+candle_atual_sombra_sup_vs_corpo: 3.94
+candle_atual_sombra_inf_vs_corpo: 0.29
 
 eventos: nenhum cruzamento nesta vela
 mediana_corpo_20: 0.045550
@@ -132,7 +132,7 @@ alertas_tecnicos: faixa_5_776_5_800, rompimento_confirmado_5_73, divergencia_bul
 zonas_automaticas_total: 6
 zona_auto_1: id=usdt|diario|z46 tipo=resistencia status=ativa estado=em_teste score=67 estrutural=5.786564-5.824436 operacional=5.775813-5.835187 centro=5.805500 toques=7 rejeicoes=1 role_reversal=nao dist_pct=-0.38 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 zona_auto_2: id=usdt|diario|z32 tipo=resistencia status=ativa estado=abaixo score=66 estrutural=5.924871-5.945129 operacional=5.902863-5.962237 centro=5.932550 toques=5 rejeicoes=3 role_reversal=nao dist_pct=-2.52 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_3: id=usdt|diario|z33 tipo=resistencia status=ativa estado=abaixo score=72 estrutural=5.956950-5.963050 operacional=5.930313-5.989687 centro=5.960000 toques=9 rejeicoes=6 role_reversal=sim dist_pct=-2.97 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
+zona_auto_3: id=usdt|diario|z33 tipo=resistencia status=ativa estado=abaixo score=72 estrutural=5.956950-5.963050 operacional=5.930313-5.989687 centro=5.960000 toques=9 rejeicoes=6 role_reversal=sim dist_pct=-2.96 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 zona_auto_4: id=usdt|diario|z57 tipo=resistencia status=ativa estado=em_teste score=79 estrutural=5.776042-5.788958 operacional=5.752813-5.812187 centro=5.782500 toques=6 rejeicoes=3 role_reversal=nao dist_pct=0.01 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 zona_auto_5: id=usdt|diario|z69 tipo=resistencia status=ativa estado=acima score=85 estrutural=5.743778-5.752222 operacional=5.718313-5.777687 centro=5.748000 toques=12 rejeicoes=6 role_reversal=sim dist_pct=0.61 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 zona_auto_6: id=usdt|diario|z30 tipo=suporte status=ativa estado=acima score=99 estrutural=5.722155-5.735845 operacional=5.699313-5.758687 centro=5.729000 toques=7 rejeicoes=5 role_reversal=sim dist_pct=0.95 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
@@ -271,17 +271,17 @@ deterioracao_tendencia: nenhuma
 
 USDT/BRL
 timeframe: semanal
-preco_atual: 5.7832
+preco_atual: 5.7833
 vela_atual_em_formacao: sim
 candle_atual_data: 2026-12-07
 candle_atual_open: 5.8894
 candle_atual_high: 5.9085
 candle_atual_low: 5.6535
-candle_atual_close_provisorio: 5.7832
+candle_atual_close_provisorio: 5.7833
 candle_atual_var_pct_desde_abertura: -1.80
 ema89: 5.3526
 posicao_vs_ema89: acima
-distancia_ema89_pct: 8.04
+distancia_ema89_pct: 8.05
 
 # principais: calculados SOMENTE com velas semanais fechadas
 rsi_length: 14
@@ -345,16 +345,16 @@ niveis_manuais_faixas_corroboradas: 16 de 16
 niveis_manuais_faixas_sem_zona: nenhuma
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.877
+fracao_periodo_decorrida: 0.879
 volume_parcial: sim
-volume_atual: 559823350.5000
+volume_atual: 559856579.2000
 volume_ultima_fechada: 730667742.9000
 volume_media20: 444712608.0900
 volume_vs_media_pct: 64.30
 volume_referencia: ultima_vela_fechada
 volume_classificacao: expansao_forte
 volume_tendencia_3_fechadas: crescente
-trades_vela_atual: 376135
+trades_vela_atual: 376434
 volume_semana_dias_fechados: 6
 volume_semana_soma_dias_fechados: 554456094.4000
 volume_semanas_anteriores_mesmos_dias_media: 461761575.2750
@@ -379,9 +379,9 @@ sombra_sup_pct_range: 11.86
 sombra_inf_pct_range: 19.85
 sombra_sup_vs_corpo: 0.17
 sombra_inf_vs_corpo: 0.29
-candle_atual_corpo_pct_range: 41.65
+candle_atual_corpo_pct_range: 41.61
 candle_atual_sombra_sup_pct_range: 7.49
-candle_atual_sombra_inf_pct_range: 50.86
+candle_atual_sombra_inf_pct_range: 50.90
 candle_atual_sombra_sup_vs_corpo: 0.18
 candle_atual_sombra_inf_vs_corpo: 1.22
 
@@ -546,9 +546,9 @@ deterioracao_tendencia: rompimento_falhou
 trilho_disponivel: sim
 trilho_par: USDT/BRL
 trilho_fonte: binance
-trilho_preco: 5.7832
+trilho_preco: 5.7833
 trilho_dia: 2026-12-13
-trilho_premio_pct: 0.67
+trilho_premio_pct: 0.68
 trilho_usd_referencia: 5.7445
 trilho_usd_referencia_dia: 2026-12-11
 trilho_premio_defasagem_dias: 2
