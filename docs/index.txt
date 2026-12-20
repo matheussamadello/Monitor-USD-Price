@@ -1,4 +1,4 @@
-timestamp: 2026-12-20 03:40 UTC
+timestamp: 2026-12-20 04:40 UTC
 fonte: USDT/BRL diario=binance semanal=binance | USD/BRL diario=yahoo/query1 semanal=yahoo/query1
 fontes_em_cascata: USDT/BRL binance -> mercadobitcoin | USD/BRL yahoo/query1 -> yahoo/query2 (vale a primeira que responder)
 indicadores: RSI e DMI/ADX por Wilder/RMA com periodos por timeframe (RSI diario 21, semanal 14; DMI/ADX diario 28/42, semanal 14/21), EMA(89) exponencial
@@ -10,14 +10,14 @@ nota: a linha "eventos:" existe so no bloco diario; no semanal ela se chama "eve
 
 USDT/BRL
 timeframe: diario
-preco_atual: 5.7182
+preco_atual: 5.7181
 vela_atual_em_formacao: sim
 candle_atual_data: 2026-12-20
 candle_atual_open: 5.7179
 candle_atual_high: 5.7222
 candle_atual_low: 5.7094
-candle_atual_close_provisorio: 5.7182
-candle_atual_var_pct_desde_abertura: 0.01
+candle_atual_close_provisorio: 5.7181
+candle_atual_var_pct_desde_abertura: 0.00
 ema89: 5.5455
 posicao_vs_ema89: acima
 distancia_ema89_pct: 3.11
@@ -82,16 +82,16 @@ niveis_manuais_faixas_corroboradas: 16 de 16
 niveis_manuais_faixas_sem_zona: nenhuma
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.153
+fracao_periodo_decorrida: 0.195
 volume_parcial: sim
-volume_atual: 4801114.9000
+volume_atual: 4858101.5000
 volume_ultima_fechada: 54126148.2000
 volume_media20: 94842502.6000
 volume_vs_media_pct: -42.93
 volume_referencia: ultima_vela_fechada
 volume_classificacao: abaixo_da_media
 volume_tendencia_3_fechadas: decrescente
-trades_vela_atual: 5598
+trades_vela_atual: 6229
 
 estrutura_preco: LH_HL
 estrutura_tendencia: lateral_contracao
@@ -111,11 +111,11 @@ sombra_sup_pct_range: 49.00
 sombra_inf_pct_range: 19.20
 sombra_sup_vs_corpo: 1.54
 sombra_inf_vs_corpo: 0.60
-candle_atual_corpo_pct_range: 2.34
-candle_atual_sombra_sup_pct_range: 31.25
+candle_atual_corpo_pct_range: 1.56
+candle_atual_sombra_sup_pct_range: 32.03
 candle_atual_sombra_inf_pct_range: 66.41
-candle_atual_sombra_sup_vs_corpo: 13.33
-candle_atual_sombra_inf_vs_corpo: 28.33
+candle_atual_sombra_sup_vs_corpo: 20.50
+candle_atual_sombra_inf_vs_corpo: 42.50
 
 eventos: ADX caiu abaixo de 25 (tendencia perdendo forca)
 mediana_corpo_20: 0.026500
@@ -271,13 +271,13 @@ deterioracao_tendencia: rompimento_falhou
 
 USDT/BRL
 timeframe: semanal
-preco_atual: 5.7182
+preco_atual: 5.7181
 vela_atual_em_formacao: sim
 candle_atual_data: 2026-12-14
 candle_atual_open: 5.7580
 candle_atual_high: 5.8110
 candle_atual_low: 5.6595
-candle_atual_close_provisorio: 5.7182
+candle_atual_close_provisorio: 5.7181
 candle_atual_var_pct_desde_abertura: -0.69
 ema89: 5.3616
 posicao_vs_ema89: acima
@@ -309,7 +309,7 @@ atr14_pct: 4.25
 
 # PROVISORIOS: incluem a vela em formacao e PODEM MUDAR ate o
 # fechamento semanal. NAO sao a referencia principal.
-rsi_provisorio: 58.26
+rsi_provisorio: 58.25
 di_plus_provisorio: 25.13
 di_minus_provisorio: 11.35
 adx_provisorio: 22.54
@@ -345,16 +345,16 @@ niveis_manuais_faixas_corroboradas: 16 de 16
 niveis_manuais_faixas_sem_zona: nenhuma
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.879
+fracao_periodo_decorrida: 0.885
 volume_parcial: sim
-volume_atual: 591498371.0000
+volume_atual: 591555357.6000
 volume_ultima_fechada: 579485053.0000
 volume_media20: 453853680.5950
 volume_vs_media_pct: 27.68
 volume_referencia: ultima_vela_fechada
 volume_classificacao: acima_da_media
 volume_tendencia_3_fechadas: irregular
-trades_vela_atual: 319308
+trades_vela_atual: 319939
 volume_semana_dias_fechados: 6
 volume_semana_soma_dias_fechados: 586697256.1000
 volume_semanas_anteriores_mesmos_dias_media: 481007424.4500
@@ -378,9 +378,9 @@ sombra_sup_pct_range: 7.49
 sombra_inf_pct_range: 40.98
 sombra_sup_vs_corpo: 0.15
 sombra_inf_vs_corpo: 0.80
-candle_atual_corpo_pct_range: 26.27
+candle_atual_corpo_pct_range: 26.34
 candle_atual_sombra_sup_pct_range: 34.98
-candle_atual_sombra_inf_pct_range: 38.75
+candle_atual_sombra_inf_pct_range: 38.68
 candle_atual_sombra_sup_vs_corpo: 1.33
 candle_atual_sombra_inf_vs_corpo: 1.47
 
@@ -545,7 +545,7 @@ deterioracao_tendencia: rompimento_falhou
 trilho_disponivel: sim
 trilho_par: USDT/BRL
 trilho_fonte: binance
-trilho_preco: 5.7182
+trilho_preco: 5.7181
 trilho_dia: 2026-12-20
 trilho_premio_pct: 1.17
 trilho_usd_referencia: 5.6522
