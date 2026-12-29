@@ -1,4 +1,4 @@
-timestamp: 2026-12-29 00:40 UTC
+timestamp: 2026-12-29 01:40 UTC
 fonte: USDT/BRL diario=binance semanal=binance | USD/BRL diario=yahoo/query1 semanal=indisponivel
 fontes_em_cascata: USDT/BRL binance -> mercadobitcoin | USD/BRL yahoo/query1 -> yahoo/query2 (vale a primeira que responder)
 indicadores: RSI e DMI/ADX por Wilder/RMA com periodos por timeframe (RSI diario 21, semanal 14; DMI/ADX diario 28/42, semanal 14/21), EMA(89) exponencial
@@ -10,13 +10,13 @@ nota: a linha "eventos:" existe so no bloco diario; no semanal ela se chama "eve
 
 USDT/BRL
 timeframe: diario
-preco_atual: 5.6891
+preco_atual: 5.6892
 vela_atual_em_formacao: sim
 candle_atual_data: 2026-12-29
 candle_atual_open: 5.6891
 candle_atual_high: 5.6892
 candle_atual_low: 5.6869
-candle_atual_close_provisorio: 5.6891
+candle_atual_close_provisorio: 5.6892
 candle_atual_var_pct_desde_abertura: 0.00
 ema89: 5.5726
 posicao_vs_ema89: acima
@@ -41,7 +41,7 @@ atr14_pct: 1.21
 
 # PROVISORIOS: incluem a vela em formacao e PODEM MUDAR ate o
 # fechamento diario. NAO sao a referencia principal.
-rsi_provisorio: 49.60
+rsi_provisorio: 49.61
 di_plus_provisorio: 22.14
 di_minus_provisorio: 21.06
 adx_provisorio: 20.34
@@ -82,16 +82,16 @@ niveis_manuais_faixas_corroboradas: 15 de 16
 niveis_manuais_faixas_sem_zona: faixa_4_874_4_893
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.028
+fracao_periodo_decorrida: 0.070
 volume_parcial: sim
-volume_atual: 652800.2000
+volume_atual: 1346098.9000
 volume_ultima_fechada: 100473476.4000
 volume_media20: 73794402.6050
 volume_vs_media_pct: 36.15
 volume_referencia: ultima_vela_fechada
 volume_classificacao: acima_da_media
 volume_tendencia_3_fechadas: irregular
-trades_vela_atual: 1346
+trades_vela_atual: 2741
 
 estrutura_preco: LH_HL
 estrutura_tendencia: lateral_contracao
@@ -110,11 +110,11 @@ sombra_sup_pct_range: 38.04
 sombra_inf_pct_range: 45.92
 sombra_sup_vs_corpo: 2.37
 sombra_inf_vs_corpo: 2.86
-candle_atual_corpo_pct_range: 0.00
-candle_atual_sombra_sup_pct_range: 4.35
+candle_atual_corpo_pct_range: 4.35
+candle_atual_sombra_sup_pct_range: 0.00
 candle_atual_sombra_inf_pct_range: 95.65
-candle_atual_sombra_sup_vs_corpo: --
-candle_atual_sombra_inf_vs_corpo: --
+candle_atual_sombra_sup_vs_corpo: 0.00
+candle_atual_sombra_inf_vs_corpo: 22.00
 
 eventos: nenhum cruzamento nesta vela
 mediana_corpo_20: 0.017650
@@ -130,10 +130,10 @@ alertas_tecnicos: nenhum
 
 zonas_automaticas_total: 6
 zona_auto_1: id=usdt|diario|z45 tipo=suporte status=ativa estado=em_teste score=85 estrutural=5.691552-5.708448 operacional=5.682761-5.717239 centro=5.700000 toques=11 rejeicoes=7 role_reversal=sim dist_pct=-0.19 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_2: id=usdt|diario|z30 tipo=suporte status=ativa estado=abaixo score=99 estrutural=5.722155-5.735845 operacional=5.711761-5.746239 centro=5.729000 toques=7 rejeicoes=5 role_reversal=sim dist_pct=-0.70 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
+zona_auto_2: id=usdt|diario|z30 tipo=suporte status=ativa estado=abaixo score=99 estrutural=5.722155-5.735845 operacional=5.711761-5.746239 centro=5.729000 toques=7 rejeicoes=5 role_reversal=sim dist_pct=-0.69 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 zona_auto_3: id=usdt|diario|z69 tipo=resistencia status=ativa estado=abaixo score=82 estrutural=5.744552-5.751448 operacional=5.730761-5.765239 centro=5.748000 toques=12 rejeicoes=6 role_reversal=sim dist_pct=-1.02 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
 zona_auto_4: id=usdt|diario|z28 tipo=suporte status=ativa estado=acima score=83 estrutural=5.627690-5.653310 operacional=5.629911-5.664389 centro=5.647150 toques=14 rejeicoes=11 role_reversal=sim dist_pct=0.74 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_5: id=usdt|diario|z29 tipo=suporte status=ativa estado=acima score=94 estrutural=5.643024-5.648976 operacional=5.628761-5.663239 centro=5.646000 toques=5 rejeicoes=3 role_reversal=sim dist_pct=0.76 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
+zona_auto_5: id=usdt|diario|z29 tipo=suporte status=ativa estado=acima score=94 estrutural=5.643024-5.648976 operacional=5.628761-5.663239 centro=5.646000 toques=5 rejeicoes=3 role_reversal=sim dist_pct=0.77 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 zona_auto_6: id=usdt|diario|z92 tipo=suporte status=ativa estado=acima score=78 estrutural=5.584962-5.617038 operacional=5.582711-5.617189 centro=5.599950 toques=12 rejeicoes=10 role_reversal=sim dist_pct=1.59 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 
 confluencia_entrada: di_plus_dominante
@@ -144,13 +144,13 @@ deterioracao_tendencia: rompimento_falhou
 USD/BRL
 timeframe: diario
 dados_avisos: Yahoo 1h: sessao reduzida (feriado provavel), vela montada com as horas disponiveis: 2026-12-25 (2 de 12 horas com negocio)
-preco_atual: 5.6778
+preco_atual: 5.6780
 vela_atual_em_formacao: sim
 candle_atual_data: 2026-12-28
 candle_atual_open: 5.6436
 candle_atual_high: 5.6871
 candle_atual_low: 5.6436
-candle_atual_close_provisorio: 5.6778
+candle_atual_close_provisorio: 5.6780
 candle_atual_var_pct_desde_abertura: 0.61
 ema89: 5.4607
 posicao_vs_ema89: acima
@@ -175,7 +175,7 @@ atr14_pct: 1.19
 
 # PROVISORIOS: incluem a vela em formacao e PODEM MUDAR ate o
 # fechamento diario. NAO sao a referencia principal.
-rsi_provisorio: 54.43
+rsi_provisorio: 54.45
 di_plus_provisorio: 28.77
 di_minus_provisorio: 19.50
 adx_provisorio: 24.27
@@ -236,10 +236,10 @@ sombra_sup_pct_range: 0.00
 sombra_inf_pct_range: 23.88
 sombra_sup_vs_corpo: 0.00
 sombra_inf_vs_corpo: 0.31
-candle_atual_corpo_pct_range: 78.62
-candle_atual_sombra_sup_pct_range: 21.38
+candle_atual_corpo_pct_range: 79.08
+candle_atual_sombra_sup_pct_range: 20.92
 candle_atual_sombra_inf_pct_range: 0.00
-candle_atual_sombra_sup_vs_corpo: 0.27
+candle_atual_sombra_sup_vs_corpo: 0.26
 candle_atual_sombra_inf_vs_corpo: 0.00
 
 eventos: nenhum cruzamento nesta vela
@@ -256,7 +256,7 @@ alertas_tecnicos: faixa_5_671_5_701
 
 zonas_automaticas_total: 6
 zona_auto_1: id=usd|diario|z41 tipo=suporte status=ativa estado=em_teste score=73 estrutural=5.671551-5.695949 operacional=5.667004-5.700496 centro=5.683750 toques=9 rejeicoes=5 role_reversal=sim dist_pct=-0.10 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_2: id=usd|diario|z63 tipo=suporte status=ativa estado=abaixo score=72 estrutural=5.697551-5.704249 operacional=5.684154-5.717646 centro=5.700900 toques=12 rejeicoes=7 role_reversal=sim dist_pct=-0.41 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
+zona_auto_2: id=usd|diario|z63 tipo=suporte status=ativa estado=abaixo score=72 estrutural=5.697551-5.704249 operacional=5.684154-5.717646 centro=5.700900 toques=12 rejeicoes=7 role_reversal=sim dist_pct=-0.40 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 zona_auto_3: id=usd|diario|z49 tipo=resistencia status=ativa estado=abaixo score=71 estrutural=5.728651-5.748249 operacional=5.717189-5.750681 centro=5.733935 toques=13 rejeicoes=7 role_reversal=sim dist_pct=-0.98 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 zona_auto_4: id=usd|diario|z62 tipo=suporte status=ativa estado=acima score=73 estrutural=5.626451-5.636849 operacional=5.614904-5.648396 centro=5.631650 toques=11 rejeicoes=8 role_reversal=sim dist_pct=0.82 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
 zona_auto_5: id=usd|diario|z81 tipo=suporte status=ativa estado=acima score=86 estrutural=5.624351-5.631049 operacional=5.610954-5.644446 centro=5.627700 toques=6 rejeicoes=4 role_reversal=sim dist_pct=0.89 confluencia_manual=sim confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
@@ -345,16 +345,16 @@ niveis_manuais_faixas_corroboradas: 16 de 16
 niveis_manuais_faixas_sem_zona: nenhuma
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.147
+fracao_periodo_decorrida: 0.153
 volume_parcial: sim
-volume_atual: 101126276.6000
+volume_atual: 101820586.8000
 volume_ultima_fechada: 404533528.0000
 volume_media20: 465351291.6100
 volume_vs_media_pct: -13.07
 volume_referencia: ultima_vela_fechada
 volume_classificacao: normal
 volume_tendencia_3_fechadas: irregular
-trades_vela_atual: 45926
+trades_vela_atual: 47322
 volume_semana_dias_fechados: 1
 volume_semana_soma_dias_fechados: 100473476.4000
 volume_semanas_anteriores_mesmos_dias_media: 95132275.8750
@@ -422,10 +422,10 @@ FALHA: yahoo/query1: Yahoo 1h: cobertura incompleta em 2026-12-22 (hora ausente)
 trilho_disponivel: sim
 trilho_par: USDT/BRL
 trilho_fonte: binance
-trilho_preco: 5.6891
+trilho_preco: 5.6892
 trilho_dia: 2026-12-29
 trilho_premio_pct: 0.20
-trilho_usd_referencia: 5.6778
+trilho_usd_referencia: 5.6780
 trilho_usd_referencia_dia: 2026-12-28
 trilho_premio_defasagem_dias: 1
 trilho_premio_comparavel: nao
