@@ -1,4 +1,4 @@
-timestamp: 2027-01-01 13:40 UTC
+timestamp: 2027-01-01 14:40 UTC
 fonte: USDT/BRL diario=binance semanal=binance | USD/BRL diario=indisponivel semanal=indisponivel
 fontes_em_cascata: USDT/BRL binance -> mercadobitcoin | USD/BRL yahoo/query1 -> yahoo/query2 (vale a primeira que responder)
 indicadores: RSI e DMI/ADX por Wilder/RMA com periodos por timeframe (RSI diario 21, semanal 14; DMI/ADX diario 28/42, semanal 14/21), EMA(89) exponencial
@@ -10,13 +10,13 @@ nota: a linha "eventos:" existe so no bloco diario; no semanal ela se chama "eve
 
 USDT/BRL
 timeframe: diario
-preco_atual: 5.7559
+preco_atual: 5.7558
 vela_atual_em_formacao: sim
 candle_atual_data: 2027-01-01
 candle_atual_open: 5.7626
 candle_atual_high: 5.7626
 candle_atual_low: 5.7450
-candle_atual_close_provisorio: 5.7559
+candle_atual_close_provisorio: 5.7558
 candle_atual_var_pct_desde_abertura: -0.12
 ema89: 5.5827
 posicao_vs_ema89: acima
@@ -41,7 +41,7 @@ atr14_pct: 1.23
 
 # PROVISORIOS: incluem a vela em formacao e PODEM MUDAR ate o
 # fechamento diario. NAO sao a referencia principal.
-rsi_provisorio: 54.07
+rsi_provisorio: 54.06
 di_plus_provisorio: 23.19
 di_minus_provisorio: 18.82
 adx_provisorio: 19.65
@@ -82,16 +82,16 @@ niveis_manuais_faixas_corroboradas: 16 de 16
 niveis_manuais_faixas_sem_zona: nenhuma
 zonas_candidatas_a_faixa: 5.5296-5.5344 score=73 toques=9 (abaixo do fechamento)
 
-fracao_periodo_decorrida: 0.570
+fracao_periodo_decorrida: 0.611
 volume_parcial: sim
-volume_atual: 1498599.6000
+volume_atual: 1852206.6000
 volume_ultima_fechada: 20262101.0000
 volume_media20: 67140462.6300
 volume_vs_media_pct: -69.82
 volume_referencia: ultima_vela_fechada
 volume_classificacao: contracao_forte
 volume_tendencia_3_fechadas: decrescente
-trades_vela_atual: 9586
+trades_vela_atual: 10873
 
 estrutura_preco: LH_HL
 estrutura_tendencia: lateral_contracao
@@ -110,11 +110,11 @@ sombra_sup_pct_range: 5.92
 sombra_inf_pct_range: 50.33
 sombra_sup_vs_corpo: 0.14
 sombra_inf_vs_corpo: 1.15
-candle_atual_corpo_pct_range: 38.07
+candle_atual_corpo_pct_range: 38.64
 candle_atual_sombra_sup_pct_range: 0.00
-candle_atual_sombra_inf_pct_range: 61.93
+candle_atual_sombra_inf_pct_range: 61.36
 candle_atual_sombra_sup_vs_corpo: 0.00
-candle_atual_sombra_inf_vs_corpo: 1.63
+candle_atual_sombra_inf_vs_corpo: 1.59
 
 eventos: nenhum cruzamento nesta vela
 mediana_corpo_20: 0.017650
@@ -149,13 +149,13 @@ FALHA: yahoo/query1: Yahoo 1h: cobertura incompleta em 2026-12-31 (hora ausente)
 
 USDT/BRL
 timeframe: semanal
-preco_atual: 5.7559
+preco_atual: 5.7558
 vela_atual_em_formacao: sim
 candle_atual_data: 2026-12-28
 candle_atual_open: 5.6950
 candle_atual_high: 5.7760
 candle_atual_low: 5.6493
-candle_atual_close_provisorio: 5.7559
+candle_atual_close_provisorio: 5.7558
 candle_atual_var_pct_desde_abertura: 1.07
 ema89: 5.3764
 posicao_vs_ema89: acima
@@ -223,16 +223,16 @@ niveis_manuais_faixas_corroboradas: 16 de 16
 niveis_manuais_faixas_sem_zona: nenhuma
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.653
+fracao_periodo_decorrida: 0.659
 volume_parcial: sim
-volume_atual: 268451678.5000
+volume_atual: 268805268.1000
 volume_ultima_fechada: 404533528.0000
 volume_media20: 465351291.6100
 volume_vs_media_pct: -13.07
 volume_referencia: ultima_vela_fechada
 volume_classificacao: normal
 volume_tendencia_3_fechadas: irregular
-trades_vela_atual: 184229
+trades_vela_atual: 185515
 volume_semana_dias_fechados: 4
 volume_semana_soma_dias_fechados: 266953061.5000
 volume_semanas_anteriores_mesmos_dias_media: 369956580.4875
@@ -256,8 +256,8 @@ sombra_sup_pct_range: 28.59
 sombra_inf_pct_range: 64.36
 sombra_sup_vs_corpo: 4.05
 sombra_inf_vs_corpo: 9.12
-candle_atual_corpo_pct_range: 48.07
-candle_atual_sombra_sup_pct_range: 15.86
+candle_atual_corpo_pct_range: 47.99
+candle_atual_sombra_sup_pct_range: 15.94
 candle_atual_sombra_inf_pct_range: 36.07
 candle_atual_sombra_sup_vs_corpo: 0.33
 candle_atual_sombra_inf_vs_corpo: 0.75
